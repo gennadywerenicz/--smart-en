@@ -3,7 +3,7 @@
 Idea and concept of all projects: **Gennady Werenicz**.
 Implementation: Muse, Gennady's personal agent, to his specification and decisions.
 
-Russian originals: https://github.com/gennadywerenicz/--smart
+Belarusian originals: https://github.com/gennadywerenicz/--smart-be
 
 | Project | What it is |
 |---|---|
