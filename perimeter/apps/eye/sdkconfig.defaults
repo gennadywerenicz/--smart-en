@@ -1,0 +1,8 @@
+CONFIG_IDF_TARGET="esp32s3"
+# Eye: ESP32-S3 with PSRAM (e.g. N16R8). The camera writes JPEG
+# straight into a frame buffer in PSRAM; the Eye has no SD card.
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

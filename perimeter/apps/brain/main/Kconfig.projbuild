@@ -1,0 +1,19 @@
+menu "PERIMETER: Brain"
+
+    config PERIMETER_WIFI_SSID
+        string "Home Wi-Fi SSID (empty = PERIMETER-SETUP setup access point)"
+        default ""
+
+    config PERIMETER_WIFI_PASSWORD
+        string "Home Wi-Fi password"
+        default ""
+
+    config PERIMETER_TELEGRAM_TOKEN
+        string "Telegram bot token (empty = Telegram off)"
+        default ""
+
+    config PERIMETER_TELEGRAM_CHAT_ID
+        string "Telegram chat ID"
+        default ""
+
+endmenu

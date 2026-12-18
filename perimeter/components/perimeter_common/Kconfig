@@ -1,0 +1,25 @@
+menu "PERIMETER: common settings"
+
+    config PERIMETER_ESPNOW_PMK
+        string "ESP-NOW PMK (exactly 16 characters)"
+        default "perimeter-pmk-001"
+        help
+            The shared ESP-NOW encryption key. The same on the Brain, the Eyes and the Nodes.
+            The default value is for learning: change it for a real house,
+            otherwise a neighbour with the same project can read your traffic.
+
+    config PERIMETER_ESPNOW_LMK
+        string "ESP-NOW LMK (exactly 16 characters)"
+        default "perimeter-lmk-001"
+        help
+            The encryption key for a specific peer. Change this too for a real house.
+
+    config PERIMETER_CHANNEL
+        int "ESP-NOW channel if the Brain has no home Wi-Fi"
+        range 1 13
+        default 1
+        help
+            If the Brain is connected to the home router, the router sets the channel,
+            and the Eyes and Nodes learn it during pairing by scanning channels.
+
+endmenu

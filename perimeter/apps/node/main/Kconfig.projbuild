@@ -1,0 +1,18 @@
+menu "PERIMETER: Node"
+
+    config PERIMETER_NODE_TYPE
+        int "Node type: 1=Gates 2=Pump 3=Heater 4=Light 5=Sensors"
+        range 1 5
+        default 1
+        help
+            Set at build time or by jumpers on the board.
+            The type decides what the Brain calls the Node and which commands it sends it.
+
+    config PERIMETER_NODE_MAX_ON_MS
+        int "Absolute limit for an output being on, ms"
+        default 1800000
+        help
+            Safety net: even if the Brain hangs with the heater/pump on,
+            the Node switches the outputs off itself after this time. 1800000 = 30 minutes.
+
+endmenu
